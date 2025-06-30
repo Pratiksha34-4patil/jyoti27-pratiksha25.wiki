@@ -11,8 +11,10 @@ drwxrwxrwx linux command
 chmod u+rwx,g+rwx,o+rwx text.txt
 chmod u-rwx,g-rwx,o-rwx text.txt
 
+ls= for listing out of file and directories.
+pwd= print out the current working directory
 
-mkdir.darshan
+mkdir.darshan[make of directory]
 cd darshan
 cd ..
 
