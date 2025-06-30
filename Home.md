@@ -12,3 +12,9 @@ chmod u+rwx,g+rwx,o+rwx text.txt
 chmod u-rwx,g-rwx,o-rwx text.txt
 
 
+mkdir.darshan
+cd darshan
+cd ..
+
+
+
